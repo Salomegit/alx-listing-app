@@ -12,7 +12,7 @@ The ALX Listing App is designed to showcase property listings in a clean, respon
 - Responsive design with TailwindCSS
 - Scalable project structure
 
-## 📁 Project Structure
+
 
 ## 📂 Project Structure
 
@@ -39,8 +39,11 @@ The ALX Listing App is designed to showcase property listings in a clean, respon
 │
 └── README.md                # Project documentation
 
+```
+---
 
-## 🛠️ Technologies Used
+
+### 🛠️ Technologies Used
 
 - **Next.js 13+** - React framework with Pages Router
 - **TypeScript** - Type-safe JavaScript
