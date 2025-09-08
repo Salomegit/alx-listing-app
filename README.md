@@ -14,24 +14,31 @@ The ALX Listing App is designed to showcase property listings in a clean, respon
 
 ## 📁 Project Structure
 
-alx-listing-app/
+## 📂 Project Structure
 
-├── components/    
-       # Reusable UI components
-│   └── common/          # Common components used across the app
-│       ├── Card.tsx     # Property card component
-│       └── Button.tsx   # Reusable button component
-├── interfaces/          # TypeScript interface definitions
-│   └── index.ts        # All project interfaces
-├── constants/          # Application constants and configuration
-│   └── index.ts        # Constants, API URLs, sample data
-├── public/             # Static assets
-│   └── assets/         # Images, SVGs, and other media files
-├── pages/              # Next.js pages (using Pages Router)
-│   └── index.tsx       # Home page
-├── styles/             # Global styles
-│   └── globals.css     # Tailwind CSS imports and global styles
-└── README.md          # Project documentation
+```bash
+├── components/              # Reusable UI components
+│   └── common/              # Common components used across the app
+│       ├── Card.tsx         # Property card component
+│       └── Button.tsx       # Reusable button component
+│
+├── interfaces/              # TypeScript interface definitions
+│   └── index.ts             # All project interfaces
+│
+├── constants/               # Application constants and configuration
+│   └── index.ts             # Constants, API URLs, sample data
+│
+├── public/                  # Static assets
+│   └── assets/              # Images, SVGs, and other media files
+│
+├── pages/                   # Next.js pages (using Pages Router)
+│   └── index.tsx            # Home page
+│
+├── styles/                  # Global styles
+│   └── globals.css          # Tailwind CSS imports and global styles
+│
+└── README.md                # Project documentation
+
 
 ## 🛠️ Technologies Used
 
